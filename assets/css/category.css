@@ -1,0 +1,695 @@
+/**
+ * Category Page Styles
+ * 
+ * استایل‌های صفحه دسته‌بندی
+ * - Hero Section
+ * - Alloys Grid
+ * - Comparison Table
+ * - Features
+ * - Applications
+ * - FAQ
+ * - و سایر بخش‌ها
+ * 
+ * @package Eghbal_Steel
+ * @version 1.0.0
+ */
+
+/* ========================================
+   HERO SECTION
+======================================== */
+.category-hero {
+  position: relative;
+  padding: 6rem 0 4rem;
+  background: linear-gradient(135deg, var(--category-accent) 0%, var(--category-accent-dark, var(--category-accent)) 100%);
+  color: white;
+  overflow: hidden;
+}
+
+.category-hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  opacity: 0.1;
+}
+
+.category-hero-pattern {
+  width: 100%;
+  height: 100%;
+  background-image: 
+    repeating-linear-gradient(45deg, transparent, transparent 35px, rgba(255,255,255,.1) 35px, rgba(255,255,255,.1) 70px);
+}
+
+.category-hero-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.category-hero-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.category-hero-title {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+.category-hero-description {
+  font-size: 1.25rem;
+  opacity: 0.95;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.category-hero-actions {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 3rem;
+}
+
+.category-hero-stats {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+  align-items: center;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255,255,255,0.2);
+}
+
+.hero-stat {
+  text-align: center;
+}
+
+.hero-stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+}
+
+.hero-stat-label {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.hero-stat-divider {
+  width: 1px;
+  height: 40px;
+  background: rgba(255,255,255,0.2);
+}
+
+.category-hero-wave {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: 80px;
+}
+
+.category-hero-wave svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* ========================================
+   CONTENT WRAPPER
+======================================== */
+.category-content-wrapper {
+  padding: 3rem 0;
+  background: var(--bg-primary);
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 2rem;
+}
+
+.category-main-content {
+  min-width: 0; /* Fix for grid overflow */
+}
+
+.category-sidebar {
+  position: relative;
+}
+
+/* ========================================
+   SECTIONS
+======================================== */
+.category-intro-section,
+.category-alloys-section,
+.category-comparison-section,
+.category-features-section,
+.category-applications-section,
+.category-buying-tips-section,
+.category-faq-section {
+  background: var(--bg-primary);
+  border-radius: var(--radius-xl);
+  padding: 2.5rem;
+  margin-bottom: 2rem;
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-sm);
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.75rem;
+}
+
+.title-icon {
+  font-size: 2.5rem;
+}
+
+.section-description {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* ========================================
+   ALLOYS GRID
+======================================== */
+.alloys-filters {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  padding: 1rem;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-lg);
+}
+
+.filter-group {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.filter-label {
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.filter-select {
+  padding: 0.5rem 1rem;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  cursor: pointer;
+}
+
+.view-toggle {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.view-btn {
+  padding: 0.5rem;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-md);
+  background: var(--bg-primary);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.view-btn:hover,
+.view-btn.active {
+  background: var(--category-accent);
+  color: white;
+  border-color: var(--category-accent);
+}
+
+.alloys-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+.alloy-card {
+  position: relative;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: all 0.3s;
+  display: flex;
+  flex-direction: column;
+}
+
+.alloy-card:hover {
+  border-color: var(--category-accent);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-4px);
+}
+
+.alloy-badge {
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  padding: 0.5rem 0.75rem;
+  background: var(--warning);
+  color: white;
+  border-radius: var(--radius-md);
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  z-index: 1;
+}
+
+.alloy-card-content {
+  padding: 1.5rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.alloy-card-header {
+  margin-bottom: 1rem;
+}
+
+.alloy-card-title a {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.alloy-card-title a:hover {
+  color: var(--category-accent);
+}
+
+.alloy-card-subtitle {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-top: 0.25rem;
+}
+
+.alloy-card-specs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-md);
+}
+
+.spec-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.spec-label {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.spec-value {
+  font-weight: 600;
+  color: var(--text-primary);
+  font-family: monospace;
+}
+
+.alloy-card-application {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem;
+  background: var(--category-accent-light, var(--bg-secondary));
+  border-radius: var(--radius-md);
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.alloy-card-excerpt {
+  color: var(--text-secondary);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  flex: 1;
+}
+
+.alloy-card-footer {
+  padding: 1rem 1.5rem;
+  border-top: 1px solid var(--border-light);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.stock-status {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.stock-status .status-indicator {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.stock-status.in-stock {
+  color: var(--success);
+}
+
+.stock-status.on-order {
+  color: var(--warning);
+}
+
+.stock-status.custom {
+  color: var(--text-secondary);
+}
+
+/* ========================================
+   FEATURES GRID
+======================================== */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.feature-card {
+  padding: 2rem;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  transition: all 0.3s;
+}
+
+.feature-card:hover {
+  background: var(--category-accent-light);
+  transform: translateY(-4px);
+}
+
+.feature-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.feature-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.75rem;
+}
+
+.feature-description {
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* ========================================
+   APPLICATIONS GRID
+======================================== */
+.applications-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.application-card {
+  padding: 2rem;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  transition: all 0.3s;
+  border: 2px solid transparent;
+}
+
+.application-card:hover {
+  border-color: var(--category-accent);
+  transform: scale(1.05);
+}
+
+.application-icon-wrapper {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 1rem;
+  background: var(--category-accent-light);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.application-icon {
+  font-size: 2.5rem;
+}
+
+.application-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.application-description {
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.applications-stats {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem;
+  background: var(--category-accent-light);
+  border-radius: var(--radius-lg);
+}
+
+.stat-box {
+  text-align: center;
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--category-accent);
+  margin-bottom: 0.25rem;
+}
+
+.stat-label {
+  color: var(--text-secondary);
+}
+
+.stat-divider {
+  width: 1px;
+  height: 50px;
+  background: var(--border-light);
+}
+
+/* ========================================
+   BUYING TIPS
+======================================== */
+.buying-tips-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.buying-tip-card {
+  display: flex;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-lg);
+  border-right: 4px solid var(--category-accent);
+  transition: all 0.3s;
+}
+
+.buying-tip-card:hover {
+  background: var(--category-accent-light);
+  transform: translateX(-8px);
+}
+
+.tip-number {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--category-accent);
+  color: white;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.tip-content {
+  flex: 1;
+}
+
+.tip-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.tip-description {
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.tip-icon {
+  flex-shrink: 0;
+  color: var(--success);
+}
+
+.buying-tips-cta {
+  padding: 2rem;
+  background: linear-gradient(135deg, var(--category-accent) 0%, var(--category-accent-dark, var(--category-accent)) 100%);
+  border-radius: var(--radius-xl);
+  color: white;
+  text-align: center;
+}
+
+.buying-tips-cta .cta-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.buying-tips-cta .cta-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.buying-tips-cta .cta-description {
+  margin-bottom: 1.5rem;
+  opacity: 0.95;
+}
+
+.buying-tips-cta .cta-buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+@media (max-width: 1024px) {
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .category-sidebar {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .category-hero {
+    padding: 4rem 0 3rem;
+  }
+  
+  .category-hero-title {
+    font-size: 2rem;
+  }
+  
+  .category-hero-description {
+    font-size: 1rem;
+  }
+  
+  .category-hero-stats {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .hero-stat-divider {
+    display: none;
+  }
+  
+  .alloys-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .features-grid,
+  .applications-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .alloys-filters {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .applications-stats {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .stat-divider {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .category-hero-title {
+    font-size: 1.5rem;
+  }
+  
+  .section-title {
+    font-size: 1.5rem;
+  }
+  
+  .alloy-card-specs {
+    grid-template-columns: 1fr;
+  }
+  
+  .category-hero-actions,
+  .buying-tips-cta .cta-buttons {
+    flex-direction: column;
+  }
+  
+  .category-hero-actions .btn,
+  .buying-tips-cta .btn {
+    width: 100%;
+  }
+}
